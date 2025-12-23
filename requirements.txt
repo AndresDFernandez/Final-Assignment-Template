@@ -7,3 +7,4 @@ langchain_community
 rank_bm25
 gradio[oauth]
 markdownify
+smolagents

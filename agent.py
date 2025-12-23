@@ -1,7 +1,7 @@
 # Import necessary libraries
 import random
 import requests
-from smolagents import CodeAgent#, InferenceClientModel
+from smolagents import CodeAgent, InferenceClientModel
 
 # Import our custom tools from their modules
 from tools import DuckDuckGoSearchTool, WeatherInfoTool, HubStatsTool
@@ -30,8 +30,8 @@ def _create_client_model(timeout: float = 2.0):
     return models[0]
 
 # Initialize the Hugging Face / local Ollama model using internal helper
-model = _create_client_model()
-#model = ClientModel()
+#model = _create_client_model()
+model = InferenceClientModel()
 # Initialize the web search tool
 search_tool = DuckDuckGoSearchTool()
 
